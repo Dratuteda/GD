@@ -1,0 +1,6 @@
+{
+  "name": "GD Mod Porter",
+  "description": "Помощник по вайбкодингу и портированию модов Geometry Dash с 2.2081 (Geode 5.5.3) на 2.2091 (Geode 6.2.0) с разбором BetterEdit и конструктором промптов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
